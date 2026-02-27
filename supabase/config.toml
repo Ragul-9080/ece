@@ -1,0 +1,7 @@
+project_id = "pdbihwlglonurmkqwqhu"
+
+[functions.auth-guard]
+verify_jwt = false
+
+[functions.crypto-engine]
+verify_jwt = false
